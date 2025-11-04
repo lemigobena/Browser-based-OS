@@ -1,0 +1,10 @@
+# Browser-based-OS
+A fully functional operating system simulator running entirely in the browser.
+
+## Features
+- Simulated Kernel & Multi-Process Manager
+- Hierarchical Virtual File System (VFS) with persistence
+- Advanced Window Management (Drag, Resize, Z-Index)
+- Desktop Environment with Taskbar and App Launcher
+- Built-in Apps: Terminal, File Explorer, Browser, System Monitor, etc.
+- Cloud Sync & Authentication
