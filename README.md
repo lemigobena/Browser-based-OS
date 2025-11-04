@@ -12,3 +12,4 @@ A fully functional operating system simulator running entirely in the browser.
 // WIP feat/init 2025-11-04 3
 // WIP feat/init 2025-11-04 4
 // WIP feat/init 2025-11-04 6
+// WIP feat/init 2025-11-04 7
