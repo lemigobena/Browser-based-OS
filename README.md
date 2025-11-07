@@ -30,3 +30,4 @@ A fully functional operating system simulator running entirely in the browser.
 // WIP feat/init 2025-11-06 3
 // WIP feat/kernel-core 2025-11-07 0
 // WIP feat/kernel-core 2025-11-07 2
+// WIP feat/kernel-core 2025-11-07 3
