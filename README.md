@@ -8,3 +8,23 @@ A fully functional operating system simulator running entirely in the browser.
 - Desktop Environment with Taskbar and App Launcher
 - Built-in Apps: Terminal, File Explorer, Browser, System Monitor, etc.
 - Cloud Sync & Authentication
+// WIP feat/init 2025-11-04 1
+// WIP feat/init 2025-11-04 3
+// WIP feat/init 2025-11-04 4
+// WIP feat/init 2025-11-04 6
+// WIP feat/init 2025-11-04 7
+// WIP feat/init 2025-11-04 8
+// WIP feat/init 2025-11-05 0
+// WIP feat/init 2025-11-05 1
+// WIP feat/init 2025-11-05 2
+// WIP feat/init 2025-11-05 3
+// WIP feat/init 2025-11-05 4
+// WIP feat/init 2025-11-05 5
+// WIP feat/init 2025-11-05 6
+// WIP feat/init 2025-11-05 7
+// WIP feat/init 2025-11-05 8
+// WIP feat/init 2025-11-05 9
+// WIP feat/init 2025-11-06 0
+// WIP feat/init 2025-11-06 1
+// WIP feat/init 2025-11-06 2
+// WIP feat/init 2025-11-06 3
