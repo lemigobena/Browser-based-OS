@@ -80,3 +80,4 @@ A fully functional operating system simulator running entirely in the browser.
 // WIP feat/desktop-env 2025-11-18 2
 // WIP feat/desktop-env 2025-11-18 3
 // WIP feat/taskbar-ui 2025-11-19 0
+// WIP feat/taskbar-ui 2025-11-19 2
