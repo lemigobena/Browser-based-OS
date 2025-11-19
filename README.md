@@ -65,3 +65,17 @@ A fully functional operating system simulator running entirely in the browser.
 // WIP feat/window-manager 2025-11-15 0
 // WIP feat/window-manager 2025-11-15 1
 // WIP feat/window-manager 2025-11-15 2
+// WIP feat/desktop-env 2025-11-16 0
+// WIP feat/desktop-env 2025-11-16 1
+// WIP feat/desktop-env 2025-11-16 3
+// WIP feat/desktop-env 2025-11-16 4
+// WIP feat/desktop-env 2025-11-16 6
+// WIP feat/desktop-env 2025-11-17 0
+// WIP feat/desktop-env 2025-11-17 1
+// WIP feat/desktop-env 2025-11-17 2
+// WIP feat/desktop-env 2025-11-17 3
+// WIP feat/desktop-env 2025-11-17 4
+// WIP feat/desktop-env 2025-11-17 5
+// WIP feat/desktop-env 2025-11-18 1
+// WIP feat/desktop-env 2025-11-18 2
+// WIP feat/desktop-env 2025-11-18 3
