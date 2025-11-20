@@ -93,3 +93,4 @@ A fully functional operating system simulator running entirely in the browser.
 // WIP feat/taskbar-ui 2025-11-20 1
 // WIP feat/taskbar-ui 2025-11-20 2
 // WIP feat/taskbar-ui 2025-11-20 3
+// WIP feat/taskbar-ui 2025-11-20 4
