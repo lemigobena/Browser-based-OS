@@ -100,3 +100,4 @@ A fully functional operating system simulator running entirely in the browser.
 // WIP feat/taskbar-ui 2025-11-21 0
 // WIP feat/terminal-app 2025-11-22 0
 // WIP feat/terminal-app 2025-11-22 2
+// WIP feat/terminal-app 2025-11-22 3
