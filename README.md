@@ -112,3 +112,4 @@ A fully functional operating system simulator running entirely in the browser.
 // WIP feat/terminal-app 2025-11-24 0
 // WIP feat/file-explorer 2025-11-25 1
 // WIP feat/file-explorer 2025-11-25 2
+// WIP feat/file-explorer 2025-11-25 3
