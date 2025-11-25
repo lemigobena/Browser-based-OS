@@ -98,3 +98,15 @@ A fully functional operating system simulator running entirely in the browser.
 // WIP feat/taskbar-ui 2025-11-20 6
 // WIP feat/taskbar-ui 2025-11-20 7
 // WIP feat/taskbar-ui 2025-11-21 0
+// WIP feat/terminal-app 2025-11-22 0
+// WIP feat/terminal-app 2025-11-22 2
+// WIP feat/terminal-app 2025-11-22 3
+// WIP feat/terminal-app 2025-11-22 4
+// WIP feat/terminal-app 2025-11-22 5
+// WIP feat/terminal-app 2025-11-22 6
+// WIP feat/terminal-app 2025-11-22 7
+// WIP feat/terminal-app 2025-11-22 8
+// WIP feat/terminal-app 2025-11-22 9
+// WIP feat/terminal-app 2025-11-22 10
+// WIP feat/terminal-app 2025-11-23 0
+// WIP feat/terminal-app 2025-11-24 0
