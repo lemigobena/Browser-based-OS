@@ -150,3 +150,4 @@ A fully functional operating system simulator running entirely in the browser.
 // WIP feat/calculator-app 2025-12-01 5
 // WIP feat/calculator-app 2025-12-01 6
 // WIP feat/calculator-app 2025-12-01 7
+// WIP feat/calculator-app 2025-12-01 8
