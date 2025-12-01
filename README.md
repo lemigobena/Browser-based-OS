@@ -145,3 +145,4 @@ A fully functional operating system simulator running entirely in the browser.
 // WIP feat/notepad-app 2025-11-30 1
 // WIP feat/calculator-app 2025-12-01 1
 // WIP feat/calculator-app 2025-12-01 2
+// WIP feat/calculator-app 2025-12-01 3
