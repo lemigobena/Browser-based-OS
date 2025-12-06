@@ -175,3 +175,4 @@ A fully functional operating system simulator running entirely in the browser.
 // WIP feat/mini-browser 2025-12-06 5
 // WIP feat/mini-browser 2025-12-06 6
 // WIP feat/mini-browser 2025-12-06 7
+// WIP feat/mini-browser 2025-12-06 8
