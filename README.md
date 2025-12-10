@@ -186,3 +186,4 @@ A fully functional operating system simulator running entirely in the browser.
 // WIP feat/user-auth 2025-12-08 0
 // WIP feat/user-auth 2025-12-09 0
 // WIP feat/user-auth 2025-12-09 2
+// WIP feat/sys-monitor 2025-12-10 1
