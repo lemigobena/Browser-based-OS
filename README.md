@@ -211,3 +211,4 @@ A fully functional operating system simulator running entirely in the browser.
 // WIP feat/sys-monitor 2025-12-12 10
 // WIP feat/image-viewer 2025-12-13 0
 // WIP feat/image-viewer 2025-12-13 2
+// WIP feat/image-viewer 2025-12-13 3
