@@ -231,3 +231,4 @@ A fully functional operating system simulator running entirely in the browser.
 // WIP feat/image-viewer 2025-12-15 2
 // WIP feat/image-viewer 2025-12-15 3
 // WIP feat/image-viewer 2025-12-15 4
+// WIP feat/context-menu 2025-12-16 1
