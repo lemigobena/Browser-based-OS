@@ -242,3 +242,4 @@ A fully functional operating system simulator running entirely in the browser.
 // WIP feat/context-menu 2025-12-17 1
 // WIP feat/context-menu 2025-12-17 2
 // WIP feat/context-menu 2025-12-17 3
+// WIP feat/context-menu 2025-12-17 4
