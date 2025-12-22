@@ -249,3 +249,15 @@ A fully functional operating system simulator running entirely in the browser.
 // WIP feat/context-menu 2025-12-18 1
 // WIP feat/context-menu 2025-12-18 2
 // WIP feat/context-menu 2025-12-18 3
+// WIP feat/cloud-sync-final 2025-12-19 0
+// WIP feat/cloud-sync-final 2025-12-20 0
+// WIP feat/cloud-sync-final 2025-12-20 2
+// WIP feat/cloud-sync-final 2025-12-20 3
+// WIP feat/cloud-sync-final 2025-12-20 4
+// WIP feat/cloud-sync-final 2025-12-20 5
+// WIP feat/cloud-sync-final 2025-12-21 0
+// WIP feat/cloud-sync-final 2025-12-21 1
+// WIP feat/cloud-sync-final 2025-12-21 2
+// WIP feat/cloud-sync-final 2025-12-21 3
+// WIP feat/cloud-sync-final 2025-12-21 4
+// WIP feat/cloud-sync-final 2025-12-21 5
